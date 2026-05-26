@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="estilos.css">
+	<title></title>
+</head>
+<body>
+	<div id="formulario">
+		<nav id="nav">
+			<ul>
+				<il><a href="./form_ingreso.html">Login</a></il>
+				<il><a href="../index.html#productos">Productos</a></il>
+				<il><a href="../index.html#footer">Contacto</a></il>
+			</ul>
+		</nav>
+		<form class="form"method="post" action="../php/src/crear_usuario.php">
+			<h3>REGISTRO DE USUARIOS</h3>
+			<input class="control"type="text" name="nombre" id="nombre" placeholder="Ingrese su Nombre">
+			<input class="control"type="email" name="correo" id="correo" placeholder="Ingrese su Correo Electrónico">
+			<input class="control"type="password " name="contrasena" id="contraseña" placeholder="Ingrese su Contraseña">
+			<input class="control"type="password" name="contraseña2" id="contraseña" placeholder="Repita su contraseña">
+			<input class="control"type="text" name="edad" id="edad" placeholder="Ingrese su edad">
+			<input class="control"type="text" name="genero" id="genero" placeholder="Ingrese su género">
+			<input class="control"type="text" name="numero" id="numero" placeholder="Ingrese su número telefónico">
+			<input type="radio" id="cliente" name="drone" value="cliente"checked><label for="cliente">CLIENTE</label>
+			<input type="radio" id="administrador" name="drone"value="administrador"checked><label for="administrador">ADMINISTRADOR</label>
+			<p>Estoy de acuerdo con <a href="#">Términos y condiciones</a></p>
+			<p><input class="bottom"type="submit" value="Registrar"></p>
+			<p><a href="./form_ingreso.html">¿Ya tengo cuenta?</a></p>
+		</form>
+	</div>
+</body>
+</html>
+

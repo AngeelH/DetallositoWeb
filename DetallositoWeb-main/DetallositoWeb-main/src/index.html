@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="./images/logo.svg">
+    <title>Detallosito</title>
+</head>
+
+<body>
+<nav id="nav">
+    <button class="hamburger" id="hamburger-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </button>
+    <ul id="nav-links">
+        <li><a href="./formularios/form_ingreso.html">Login</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li class="cart-menu-item"> 
+            <div class="cart-icon-container">
+                <img src="./images/iconos/Carrito.svg" alt="Carrito de compras" id="cart-icon">
+                <span id="cart-count">0</span>
+            </div>
+        </li>
+    </ul>
+    </nav>
+
+<div id="presentacion">
+    <div id="contenido-presentacion">
+        <h1>Detallosito Cix</h1>
+        <p id="descripcion">Tienda Virtual │Box y Breaks temáticos ☆ Scrapbooks ♡ Cuadros Personalizados</p>
+        <div id="info">
+            <p>✨Te ayudo a crear regalos únicos para tu persona especial✨</p>
+            <p>⏰48 hrs anticipación</p>
+            <p><a href="./formularios/form_pedido.html">👇🏼Pedidos Aquí</a></p>
+
+            <div class="detallosito-and-button-wrapper">
+                <a href="" target="_blank">Detallosito</a>
+                <button id="solicitarInfoBtn" class="btn-estilo-mision">Solicitar Información Rápida</button>
+            </div>
+        </div>
+        <div id="valorMisionVision">
+            <h2>Valor, misión y visión:</h2>
+            <div id="VMV">
+                <div id="mision" class="contentVMV">
+                    <h3>Misión</h3>
+                    <p>
+                        Somos una marca de regalos que con mucha ilusión busca recordarte lo mágicos que son los
+                        pequeños detalles.
+                        Creamos y diseñamos cada uno de los regalos con mucho cariño y nos emociona muchísimo poder
+                        ayudar a encontrar el detalle perfecto para esas personas especiales.
+                    </p>
+                </div>
+                <div id="vision" class="contentVMV">
+                    <h3>Vision</h3>
+                    <p>Buscamos ser reconocidos a nivel nacional como una de las marcas más completas en regalos
+                        personalizados, realizar envíos internacionales y lo más importante ser inspiración para que
+                        muchas más personas se animen a luchar por sus sueños.</p>
+                </div>
+                <div id="valores" class="contentVMV">
+                    <h3>Valores</h3>
+                    <ol>
+                        <li>Puntualidad</li>
+                        <li>Responsabilidad</li>
+                        <li>Gestión efectiva</li>
+                        <li>Honestidad</li>
+                        <li>Cuidado del cliente</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="contenido">
+    <div id="tabla-precios">
+        <h2>Lista de Precios</h2>
+        <table>
+            <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Descripción</th>
+                <th>Precio</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Cuadro Amor</td>
+                <td>Cuadro con diseño personalizado 20x20 cm</td>
+                <td>S/. 55.00</td>
+            </tr>
+            <tr>
+                <td>Ramo de Girasoles</td>
+                <td>Ramo de girasoles color intenso y radiante</td>
+                <td>S/. 75.00</td>
+            </tr>
+            <tr>
+                <td>Box Aniversario Clásico</td>
+                <td>Caja de corazon con flores, chocolates y vino pequeño</td>
+                <td>S/. 100.00</td>
+            </tr>
+            </tbody>
+            <tfoot>
+            <tr>
+            </tr>
+            </tfoot>
+        </table>
+    </div>
+    <div id="contenido">
+        <div id="presentacion-productos">
+            <div id="texto-productos">
+                <h2>Productos</h2>
+                <p>A continuacion fotos referenciales de los productos que puedes adquirir</p>
+            </div>
+
+            <div id="productos">
+            </div>
+        </div>
+        <div id="productos">
+            <div class="product-fotos" id="fotos-cuadros">
+                <h3>Cuadros</h3>
+                <div class="carrusel">
+                    <div class="product-item">
+                        <img src="./images/productos/cuadros/cuadro1.jpg" alt="cuadro">
+                        <div class="product-info">
+                            <h4>Cuadro Amor</h4>
+                            <p class="price">S/. 55.00</p>
+                            <div class="quantity-controls">
+                                <button class="decrement-btn" data-product-id="cuadro-amor">-</button>
+                                <span class="quantity-display" id="qty-cuadro-amor">1</span>
+                                <button class="increment-btn" data-product-id="cuadro-amor">+</button>
+                            </div>
+                            <button class="add-to-cart-btn" data-product-name="Cuadro Amor" data-product-price="55.00" data-product-id="cuadro-amor">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <img src="./images/productos/cuadros/cuadro2.jpg" alt="cuadro">
+                        <div class="product-info">
+                            <h4>Cuadro Amistad</h4>
+                            <p class="price">S/. 60.00</p>
+                            <div class="quantity-controls">
+                                <button class="decrement-btn" data-product-id="cuadro-amistad">-</button>
+                                <span class="quantity-display" id="qty-cuadro-amistad">1</span>
+                                <button class="increment-btn" data-product-id="cuadro-amistad">+</button>
+                            </div>
+                            <button class="add-to-cart-btn" data-product-name="Cuadro Amistad" data-product-price="60.00" data-product-id="cuadro-amistad">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <img src="./images/productos/cuadros/cuadro3.jpg" alt="cuadro">
+                        <div class="product-info">
+                            <h4>Cuadro Familia</h4>
+                            <p class="price">S/. 65.00</p>
+                            <div class="quantity-controls">
+                                <button class="decrement-btn" data-product-id="cuadro-familia">-</button>
+                                <span class="quantity-display" id="qty-cuadro-familia">1</span>
+                                <button class="increment-btn" data-product-id="cuadro-familia">+</button>
+                            </div>
+                            <button class="add-to-cart-btn" data-product-name="Cuadro Familia" data-product-price="65.00" data-product-id="cuadro-familia">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <img src="./images/productos/cuadros/cuadro4.jpg" alt="cuadro">
+                        <div class="product-info">
+                            <h4>Cuadro Mascota</h4>
+                            <p class="price">S/. 70.00</p>
+                            <div class="quantity-controls">
+                                <button class="decrement-btn" data-product-id="cuadro-mascota">-</button>
+                                <span class="quantity-display" id="qty-cuadro-mascota">1</span>
+                                <button class="increment-btn" data-product-id="cuadro-mascota">+</button>
+                            </div>
+                            <button class="add-to-cart-btn" data-product-name="Cuadro Mascota" data-product-price="70.00" data-product-id="cuadro-mascota">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="open-modal-btn" data-modal="cuadrosModal">Más info de Cuadros</button>
+            </div>
+            <div class="product-fotos" id="fotos-flores">
+                <h3>Flores</h3>
+                <div class="carrusel">
+                    <div class="product-item">
+                        <img src="./images/productos/flores/flores1.jpg" alt="flores">
+                        <div class="product-info">
+                            <h4>Ramo de Girasoles</h4>
+                            <p class="price">S/. 75.00</p>
+                            <div class="quantity-controls">
+                                <button class="decrement-btn" data-product-id="Ramo-de-Girasoles">-</button>
+                                <span class="quantity-display" id="qty-Ramo-de-Girasoles">1</span>
+                                <button class="increment-btn" data-product-id="Ramo-de-Girasoles">+</button>
+                            </div>
+                            <button class="add-to-cart-btn" data-product-name="Ramo de Girasoles" data-product-price="75.00" data-product-id="Ramo-de-Girasoles">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <img src="./images/productos/flores/flores2.jpg" alt="flores">
+                        <div class="product-info">
+                            <h4>Ramo de Tulipanes</h4>
+                            <p class="price">S/. 80.00</p>
+                            <div class="quantity-controls">
+                                <button class="decrement-btn" data-product-id="Ramo-de-Tulipanes">-</button>
+                                <span class="quantity-display" id="qty-Ramo-de-Tulipanes">1</span>
+                                <button class="increment-btn" data-product-id="Ramo-de-Tulipanes">+</button>
+                            </div>
+                            <button class="add-to-cart-btn" data-product-name="Ramo de Tulipanes" data-product-price="80.00" data-product-id="Ramo-de-Tulipanes">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <img src="./images/productos/flores/flores3.jpg" alt="flores">
+                        <div class="product-info">
+                            <h4>Mix Floral</h4>
+                            <p class="price">S/. 90.00</p>
+                            <div class="quantity-controls">
+                                <button class="decrement-btn" data-product-id="mix-floral">-</button>
+                                <span class="quantity-display" id="qty-mix-floral">1</span>
+                                <button class="increment-btn" data-product-id="mix-floral">+</button>
+                            </div>
+                            <button class="add-to-cart-btn" data-product-name="Mix Floral" data-product-price="90.00" data-product-id="mix-floral">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="mi-seccion-de-video">
+                    <h2>Girasoles</h2>
+                    <video width="640" height="360" controls>
+                        <source src="Download.mp4" type="video/mp4">
+                        <source src="Download.webm" type="video/webm">
+                        Tu navegador no soporta el elemento de video.
+                    </video>
+                    <p>Detalle por el comienzo de la primavera</p>
+                </div>
+                <button class="open-modal-btn" data-modal="floresModal">Más info de Flores</button>
+            </div>
+            <div class="product-fotos" id="fotos-aniversario">
+                <h3>Aniversarios</h3>
+                <div class="carrusel">
+                    <div class="product-item">
+                        <img src="./images/productos/aniversario/aniversario1.jpg" alt="aniversario">
+                        <div class="product-info">
+                            <h4>Box Aniversario Clásico</h4>
+                            <p class="price">S/. 100.00</p>
+                            <div class="quantity-controls">
+                                <button class="decrement-btn" data-product-id="box-aniversario-clasico">-</button>
+                                <span class="quantity-display" id="qty-box-aniversario-clasico">1</span>
+                                <button class="increment-btn" data-product-id="box-aniversario-clasico">+</button>
+                            </div>
+                            <button class="add-to-cart-btn" data-product-name="Box Aniversario Clásico" data-product-price="100.00" data-product-id="box-aniversario-clasico">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <img src="./images/productos/aniversario/aniversario2.jpg" alt="aniversario">
+                        <div class="product-info">
+                            <h4>Box Aniversario Premium</h4>
+                            <p class="price">S/. 120.00</p>
+                            <div class="quantity-controls">
+                                <button class="decrement-btn" data-product-id="box-aniversario-premium">-</button>
+                                <span class="quantity-display" id="qty-box-aniversario-premium">1</span>
+                                <button class="increment-btn" data-product-id="box-aniversario-premium">+</button>
+                            </div>
+                            <button class="add-to-cart-btn" data-product-name="Box Aniversario Premium" data-product-price="120.00" data-product-id="box-aniversario-premium">Añadir al Carrito</button>
+                        </div>
+                    </div>
+                </div>
+                <button class="open-modal-btn" data-modal="aniversariosModal">Más info de Aniversarios</button>
+            </div>
+        </div>
+    </div>
+    <div id="contacto">
+        <h2>Contacto: </h2>
+        <div id="info_Contacto">
+            <h4><b>Representante: </b>Angel Hurtado Davila</h4>
+            <div id="direccion">
+                <p><b>Dirección: </b><a
+                        href="https://www.google.com.pe/maps/place/Plaza+Bolognesi/@-6.775661,-79.8400528,213m/data=!3m1!1e3!4m5!3m4!1s0x904cef28bb14d92f:0x8339cb5aa708b937!8m2!3d-6.7757263!4d-79.840093?hl=es">PLAZA
+                    BOLOGNESI </a></p>
+                <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d926.0031733773718!2d-79.8400528!3d-6.775661!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x904cef28bb14d92f%3A0x8339cb5aa708b937!2sPlaza%20Bolognesi!5e1!3m2!1ses!2spe!4v1662598544588!5m2!1ses!2spe"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <p><b>E-mail: </b>detallositochiclayo@gmail.com</p>
+            <p><b>Teléfono: </b>963184041</p>
+            <p><b>Horario de Atención: </b>9 A.M - 10 P.M</p>
+        </div>
+    </div>
+
+</div>
+<div id="footer">
+    <a class="icon-contact" target="_blank" href="https://www.facebook.com/Detallosito/"><img
+            src="./images/iconos/facebook.svg" alt="facebook"></a>
+    <a class="icon-contact" target="_blank" href="https://www.instagram.com/detallosito.cix/"><img
+            src="./images/iconos/instragram.svg" alt="instagram"></a>
+    <a class="icon-contact" target="_blank" href="https://www.tiktok.com/@detallosito"><img
+            src="./images/iconos/tiktok.svg" alt="tiktok"></a>
+    <a class="icon-contact" target="_blank" href="https://api.whatsapp.com/send?phone=51953596787"><img
+            src="./images/iconos/whatsapp.svg" alt="whatsapp"></a>
+    <a class="icon-contact" target="_blank" href="mailto:detallositochiclayo@gmail.com"><img
+            src="./images/iconos/message.svg" alt="mail"></a>
+</div>
+
+<div id="cuadrosModal" class="modal">
+    <div class="modal-content">
+        <span class="close-button">×</span>
+        <h3>Información Adicional de Cuadros</h3>
+        <p>Nuestros cuadros personalizados son perfectos para inmortalizar momentos especiales. Puedes elegir el tamaño, el estilo y las fotos que desees. Trabajamos con materiales de alta calidad para asegurar un acabado duradero y hermoso.</p>
+        <p>¡Contáctanos para una cotización personalizada!</p>
+    </div>
+</div>
+
+<div id="floresModal" class="modal">
+    <div class="modal-content">
+        <span class="close-button">×</span>
+        <h3>Información Adicional de Flores</h3>
+        <p>Ofrecemos una variedad de arreglos florales frescos y vibrantes, ideales para cualquier ocasión. Desde ramos de rosas clásicos hasta arreglos más elaborados con flores de temporada. Las flores son el detalle perfecto para expresar amor y gratitud.</p>
+    </div>
+</div>
+
+<div id="aniversariosModal" class="modal">
+    <div class="modal-content">
+        <span class="close-button">×</span>
+        <h3>Información Adicional de Aniversarios</h3>
+        <p>Celebra tu aniversario con nuestros kits especiales. Diseñamos boxes temáticos con dulces, accesorios y recuerdos que harán de tu celebración un momento inolvidable. Personalizamos cada detalle para que se ajuste a vuestra historia de amor.</p>
+        <p>¡Haz tu pedido con anticipación para asegurar la disponibilidad!</p>
+    </div>
+</div>
+
+<div id="shoppingCartModal" class="modal">
+    <div class="modal-content">
+        <span class="close-button">×</span>
+        <h3>Tu Carrito de Compras</h3>
+        <ul id="cart-items">
+            </ul>
+        <p>Total: S/. <span id="cart-total">0.00</span></p>
+        <button id="checkout-button" class="btn-estilo-mision">Proceder al Pago</button>
+    </div>
+</div>
+<script src="./main.js"></script>
+</body>
+</html>
